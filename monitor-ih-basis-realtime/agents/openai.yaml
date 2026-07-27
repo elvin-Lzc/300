@@ -1,0 +1,4 @@
+interface:
+  display_name: "IH贴水实时监控"
+  short_description: "管理IH非当月动态选约、分钟阈值、邮件提醒及后台进程"
+  default_prompt: "Use $monitor-ih-basis-realtime to inspect or operate the IH non-front dynamic contract basis monitor and its role/month thresholds."
